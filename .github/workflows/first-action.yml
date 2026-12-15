@@ -7,5 +7,5 @@ jobs:
       - name: Print Greeting
         run: echo "Hello"
       - name: Print goodbye
-        run echo "Done"
+        run: echo "Done"
         
